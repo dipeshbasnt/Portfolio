@@ -14,7 +14,7 @@ const App = () => {
     </div>
     <div id='parent2'>
       
-    </div>
+    </div> 
     </>
   )
 }
