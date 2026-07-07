@@ -38,36 +38,141 @@
 // }
 
 // export default App
-import { Bookmark } from 'lucide-react'
+
 import React from 'react'
+import Card from './components/Card.jsx'
+import User from './components/user.jsx'
 
 const App = () => {
+    const jobListings = [
+  {
+   
+    brandLogo: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Google_Favicon_2025.svg/330px-Google_Favicon_2025.svg.png",
+    companyName: "Google",
+    datePosted: "2 days ago",
+    post: "UI/UX Designer",
+    tag1: "Full-time",
+    tag2: "Senior Level",
+    pay: "$65/hr",
+    location: "Duhabi, Nepal",
+  },
+  {
+   
+    brandLogo: "https://tse4.mm.bing.net/th/id/OIP.KzOFPzLnbMPTb4zlzxi8PgHaHa?cb=thfvnextfalcon4&rs=1&pid=ImgDetMain&o=7&rm=3",
+    companyName: "Apple",
+    datePosted: "5 days ago",
+    post: "Product Designer",
+    tag1: "Full-time",
+    tag2: "Senior Level",
+    pay: "$72/hr",
+    location: "Duhabi, Nepal",
+  },
+  {
+   
+    brandLogo: "/logos/meta.png",
+    companyName: "Meta",
+    datePosted: "1 day ago",
+    post: "UX Researcher",
+    tag1: "Part-time",
+    tag2: "Junior Level",
+    pay: "$42/hr",
+    location: "Duhabi, Nepal",
+  },
+  {
+   
+    brandLogo: "/logos/amazon.png",
+    companyName: "Amazon",
+    datePosted: "4 days ago",
+    post: "Frontend Developer",
+    tag1: "Full-time",
+    tag2: "Junior Level",
+    pay: "$48/hr",
+    location: "Duhabi, Nepal",
+  },
+  {
+   
+    brandLogo: "/logos/netflix.png",
+    companyName: "Netflix",
+    datePosted: "3 days ago",
+    post: "UI Engineer",
+    tag1: "Full-time",
+    tag2: "Senior Level",
+    pay: "$78/hr",
+    location: "Duhabi, Nepal",
+  },
+  {
+   
+    brandLogo: "/logos/microsoft.png",
+    companyName: "Microsoft",
+    datePosted: "6 days ago",
+    post: "Visual Designer",
+    tag1: "Part-time",
+    tag2: "Junior Level",
+    pay: "$40/hr",
+    location: "Duhabi, Nepal",
+  },
+  {
+   
+    brandLogo: "/logos/nvidia.png",
+    companyName: "NVIDIA",
+    datePosted: "7 days ago",
+    post: "Product Designer",
+    tag1: "Full-time",
+    tag2: "Senior Level",
+    pay: "$82/hr",
+    location: "Duhabi, Nepal",
+  },
+  {
+   
+    brandLogo: "/logos/adobe.png",
+    companyName: "Adobe",
+    datePosted: "2 days ago",
+    post: "UX Designer",
+    tag1: "Full-time",
+    tag2: "Junior Level",
+    pay: "$52/hr",
+    location: "Duhabi, Nepal",
+  },
+  {
+   
+    brandLogo: "/logos/salesforce.png",
+    companyName: "Salesforce",
+    datePosted: "8 days ago",
+    post: "Interaction Designer",
+    tag1: "Part-time",
+    tag2: "Senior Level",
+    pay: "$60/hr",
+    location: "Duhabi, Nepal",
+  },
+  {
+   
+    brandLogo: "/logos/oracle.png",
+    companyName: "Oracle",
+    datePosted: "9 days ago",
+    post: "UI Designer",
+    tag1: "Full-time",
+    tag2: "Junior Level",
+    pay: "$46/hr",
+    location: "Duhabi, Nepal",
+  },
+];
+console.log(jobListings)
+
+
+   
+  
     return (
         <div className="parent">
-            <div className="card">
-                <div>
-                <div className="top">
-                    <img src="https://plus.unsplash.com/premium_photo-1671656349322-41de944d259b?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8cG9ydHJhaXR8ZW58MHx8MHx8fDA%3D" alt="" className="src" />
-                    <button>Save  <Bookmark  size={16}/> </button>
-                </div>
-                <div className="center">
-                    <h3> Amazon<span> 5 days ago</span></h3>
-                    <h1>Senior UI/UX Designer</h1>
-                    <div className="tag">
-                        <h4>Part-time</h4>
-                        <h4>Senior level</h4>
-                    </div>
-                </div>
-                <div className="bottom">
-                    <div>
-                    <h3>$120/hr</h3>
-                    <p>Mumbai,India</p>
-                    </div>
-                    <button>Apply Now</button>
+        {jobListings.map(function(elem,idx){
+            console.log(idx)
+          return
+        <div key={idx}>
+                      <Card  company={elem.companyName} post={elem.post} brandLogo={elem.brandLogo} tag1={elem.tag1} tag2={elem.tag2} pay={elem.pay} datePosted={elem.datePosted} location={elem.location}/>
 
-                </div>
-                </div>
             </div>
+          
+        })}
+
         </div>
 
 

@@ -18,14 +18,15 @@ body{
 }
 .parent{
   background-color: #111;
-  height: 100vh;
+  min-height: 100vh;
   width: 100%;
   display: flex;
   gap: 20px;
   padding: 20px;
+  flex-wrap: wrap;
 }
 .card {
-  height: 350px;
+  minheight: 380px;
   width: 320px; 
   background-color: #fff;
   border: 1px solid #ccc;
@@ -51,14 +52,15 @@ body{
 
 }
 .top button{
+  background-color: #f8fafc;
   display: flex;
   align-items: center;
   padding: 5px 10px;
   border-radius: 5px;
   font-size: 14px;
-   color: #8;
+   color: #64748b;
   gap: 5px;
-  border: 1px solid #ccc;
+  border: 1px solid #e5e7eb;
   
   
 }
