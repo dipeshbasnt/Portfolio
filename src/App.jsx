@@ -41,7 +41,7 @@
 
 import React from 'react'
 import Card from './components/Card.jsx'
-import User from './components/user.jsx'
+
 
 const App = () => {
     const jobListings = [
@@ -156,7 +156,7 @@ const App = () => {
     location: "Duhabi, Nepal",
   },
 ];
-console.log(jobListings)
+// console.log(jobListings)
 
 
    
@@ -165,8 +165,7 @@ console.log(jobListings)
         <div className="parent">
         {jobListings.map(function(elem,idx){
             console.log(idx)
-          return
-        <div key={idx}>
+          return<div key={idx}>
                       <Card  company={elem.companyName} post={elem.post} brandLogo={elem.brandLogo} tag1={elem.tag1} tag2={elem.tag2} pay={elem.pay} datePosted={elem.datePosted} location={elem.location}/>
 
             </div>
